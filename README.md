@@ -34,7 +34,9 @@ I’m interested in the intersection of **cybersecurity, software, and creative 
 ##  PROJECTS // SELECTED BUILDS
 
 <div align="center">
-  <a href="https://github.com/fahadsami69/Ipsc-strangers"><img src="https://raw.githubusercontent.com/fahadsami69/fahadsami69/main/assets/project-grid.svg" width="100%" alt="Animated project cards"/></a>\n  <br/>\n  <img src="https://raw.githubusercontent.com/fahadsami69/fahadsami69/main/assets/codeflow.svg" width="100%" alt="Animated explore build refine circuit"/>
+  <a href="https://github.com/fahadsami69/Ipsc-strangers"><img src="https://raw.githubusercontent.com/fahadsami69/fahadsami69/main/assets/project-grid.svg" width="100%" alt="Animated project cards"/></a>
+  <br/>
+  <img src="https://raw.githubusercontent.com/fahadsami69/fahadsami69/main/assets/codeflow.svg" width="100%" alt="Animated explore build refine circuit"/>
   <br/>
   <a href="https://github.com/fahadsami69/Ipsc-strangers">IPSC STRANGERS</a> ·
   <a href="https://github.com/fahadsami69/html-portfolio">PORTFOLIO</a> ·
@@ -44,7 +46,8 @@ I’m interested in the intersection of **cybersecurity, software, and creative 
 
 ##  ACTIVITY // GITHUB
 
-<div align="center">\n  <img src="https://raw.githubusercontent.com/fahadsami69/fahadsami69/main/assets/telemetry.svg" width="100%" alt="Decorative animated activity visualizer"/>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/fahadsami69/fahadsami69/main/assets/telemetry.svg" width="100%" alt="Decorative animated activity visualizer"/>
   <a href="https://github.com/fahadsami69?tab=repositories"><img src="https://img.shields.io/github?label=PUBLIC%20REPOSITORIES&logo=github&style=for-the-badge&color=071827" alt="GitHub public repositories"/></a>
   <img src="https://img.shields.io/github/followers/fahadsami69?label=FOLLOWERS&logo=github&style=for-the-badge&color=071827" alt="GitHub followers"/>
   <img src="https://img.shields.io/github/stars/fahadsami69?label=TOTAL%20STARS&logo=github&style=for-the-badge&color=071827" alt="GitHub stars"/>
