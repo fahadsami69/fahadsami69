@@ -4,7 +4,7 @@
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2400&pause=700&color=00D4FF&center=true&vCenter=true&width=700&lines=I+explore+what+others+overlook.;Curiosity+is+my+favorite+exploit.;Build.+Break.+Understand.+Repeat.;Turning+ideas+into+real+things." alt="Animated introduction"/>
   <br/>
-  <img src="https://komarev.com/ghpvc/?username=fahadsami69&style=for-the-badge&color=063B58&label=PROFILE+SCANS" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=fahadsami69&style=for-the-badge&color=063B58&label=PROFILE+VIEWS" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/fahadsami69?style=for-the-badge&color=063B58&labelColor=02050B&label=FOLLOWERS" alt="Followers"/>
 </div>
 
