@@ -21,6 +21,14 @@ I’m interested in the intersection of **cybersecurity, software, and creative 
 
 > Exploring systems. Breaking assumptions. Building things that matter.
 
+##  CLASSIFIED // PERSONA LAB
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/fahadsami69/fahadsami69/main/assets/nightfall-protocol.svg" width="100%" alt="Fictional cyberpunk roleplay simulation panel"/>
+  <br/>
+  <sub>FICTIONAL CONCEPT UI · STORY MODE · NOT A REAL-WORLD OPERATION</sub>
+</div>
+
 ##  ARSENAL // TOOLS & TOPICS
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,cloudflare,linux,bash,vscode&theme=dark&perline=5" alt="Technology icons"/>
