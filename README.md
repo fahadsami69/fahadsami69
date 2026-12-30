@@ -32,21 +32,57 @@ I’m interested in the intersection of **cybersecurity, software, and creative 
 </div>
 
 ##  DEPLOYED // SELECTED PROJECTS
+
 <div align="center">
-  <a href="https://github.com/fahadsami69/Ipsc-strangers"><img src="https://github-readme-stats.vercel.app/api/pin/?username=fahadsami69&repo=Ipsc-strangers&theme=transparent&hide_border=true&title_color=00D4FF&text_color=C9D7E5&icon_color=00D4FF" alt="IPSC Strangers"/></a>
-  <a href="https://github.com/fahadsami69/html-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=fahadsami69&repo=html-portfolio&theme=transparent&hide_border=true&title_color=00D4FF&text_color=C9D7E5&icon_color=00D4FF" alt="Portfolio"/></a>
-  <a href="https://github.com/fahadsami69/creative-code-reels"><img src="https://github-readme-stats.vercel.app/api/pin/?username=fahadsami69&repo=creative-code-reels&theme=transparent&hide_border=true&title_color=00D4FF&text_color=C9D7E5&icon_color=00D4FF" alt="Creative Code Reels"/></a>
-  <a href="https://github.com/fahadsami69/8toy"><img src="https://github-readme-stats.vercel.app/api/pin/?username=fahadsami69&repo=8toy&theme=transparent&hide_border=true&title_color=00D4FF&text_color=C9D7E5&icon_color=00D4FF" alt="8toy"/></a>
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>01 / IPSC STRANGERS</h3>
+        <sub>College stranger-chat platform</sub><br/><br/>
+        <a href="https://github.com/fahadsami69/Ipsc-strangers"><img src="https://img.shields.io/github/stars/fahadsami69/Ipsc-strangers?style=flat-square&color=00D4FF&label=STARS" alt="IPSC Strangers stars"/></a>
+        <a href="https://img.shields.io/github/languages/top/fahadsami69/Ipsc-strangers"><img src="https://img.shields.io/github/languages/top/fahadsami69/Ipsc-strangers?style=flat-square&color=163B58&label=LANGUAGE" alt="IPSC Strangers language"/></a>
+        <br/><a href="https://github.com/fahadsami69/Ipsc-strangers">OPEN REPOSITORY ↗</a>
+      </td>
+      <td width="50%" valign="top">
+        <h3>02 / PORTFOLIO</h3>
+        <sub>Personal web portfolio</sub><br/><br/>
+        <a href="https://github.com/fahadsami69/html-portfolio"><img src="https://img.shields.io/github/stars/fahadsami69/html-portfolio?style=flat-square&color=00D4FF&label=STARS" alt="Portfolio stars"/></a>
+        <a href="https://img.shields.io/github/languages/top/fahadsami69/html-portfolio"><img src="https://img.shields.io/github/languages/top/fahadsami69/html-portfolio?style=flat-square&color=163B58&label=LANGUAGE" alt="Portfolio language"/></a>
+        <br/><a href="https://github.com/fahadsami69/html-portfolio">OPEN REPOSITORY ↗</a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>03 / CREATIVE CODE REELS</h3>
+        <sub>Creative coding experiments</sub><br/><br/>
+        <a href="https://github.com/fahadsami69/creative-code-reels"><img src="https://img.shields.io/github/stars/fahadsami69/creative-code-reels?style=flat-square&color=00D4FF&label=STARS" alt="Creative Code Reels stars"/></a>
+        <a href="https://img.shields.io/github/languages/top/fahadsami69/creative-code-reels"><img src="https://img.shields.io/github/languages/top/fahadsami69/creative-code-reels?style=flat-square&color=163B58&label=LANGUAGE" alt="Creative Code Reels language"/></a>
+        <br/><a href="https://github.com/fahadsami69/creative-code-reels">OPEN REPOSITORY ↗</a>
+      </td>
+      <td width="50%" valign="top">
+        <h3>04 / 8TOY</h3>
+        <sub>Experimental web project</sub><br/><br/>
+        <a href="https://github.com/fahadsami69/8toy"><img src="https://img.shields.io/github/stars/fahadsami69/8toy?style=flat-square&color=00D4FF&label=STARS" alt="8toy stars"/></a>
+        <a href="https://img.shields.io/github/languages/top/fahadsami69/8toy"><img src="https://img.shields.io/github/languages/top/fahadsami69/8toy?style=flat-square&color=163B58&label=LANGUAGE" alt="8toy language"/></a>
+        <br/><a href="https://github.com/fahadsami69/8toy">OPEN REPOSITORY ↗</a>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ##  TELEMETRY // GITHUB ACTIVITY
+
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=fahadsami69&show_icons=true&hide_border=true&bg_color=00000000&title_color=00D4FF&text_color=C9D7E5&icon_color=00D4FF&include_all_commits=true" alt="GitHub stats"/>
+  <a href="https://github.com/fahadsami69?tab=repositories"><img src="https://img.shields.io/github?label=PUBLIC%20REPOSITORIES&logo=github&style=for-the-badge&color=071827" alt="GitHub public repositories"/></a>
+  <img src="https://img.shields.io/github/followers/fahadsami69?label=FOLLOWERS&logo=github&style=for-the-badge&color=071827" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/fahadsami69?label=TOTAL%20STARS&logo=github&style=for-the-badge&color=071827" alt="GitHub stars"/>
+  <br/><br/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=fahadsami69&show_icons=true&hide_border=true&bg_color=00000000&title_color=00D4FF&text_color=C9D7E5&icon_color=00D4FF&include_all_commits=true&rank_icon=github" alt="GitHub stats"/>
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahadsami69&layout=compact&hide_border=true&bg_color=00000000&title_color=00D4FF&text_color=C9D7E5&langs_count=8" alt="Top languages"/>
+  <br/><br/>
+  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=fahadsami69&bg_color=00000000&color=C9D7E5&line=00D4FF&point=4B8DFF&area=true&area_color=063B58&hide_border=true" alt="GitHub activity graph"/>
   <br/>
-  <img width="78%" src="https://streak-stats.demolab.com?user=fahadsami69&theme=transparent&hide_border=true&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=C9D7E5&dates=8293A8&currStreakNum=EAFBFF&sideNums=EAFBFF" alt="Contribution streak"/>
-  <br/>
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=fahadsami69&bg_color=00000000&color=C9D7E5&line=00D4FF&point=4B8DFF&area=true&area_color=063B58&hide_border=true" alt="Animated contribution activity graph"/>
+  <sub>LIVE DATA · Updates when GitHub and the stats providers refresh their caches</sub>
 </div>
 
 ##  CONTRIBUTION MATRIX
