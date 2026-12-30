@@ -21,6 +21,13 @@ I’m interested in the intersection of **cybersecurity, software, and creative 
 
 > Exploring systems. Breaking assumptions. Building things that matter.
 
+##  ANALYTICS // SIGNAL OVERVIEW
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/fahadsami69/fahadsami69/main/assets/simulated-analytics.svg" width="100%" alt="Fictional profile analytics demo panel"/>
+  <sub>Concept numbers only — actual GitHub views, followers and stars are shown in the live badges below.</sub>
+</div>
+
 ##  CLASSIFIED // PERSONA LAB
 
 <div align="center">
