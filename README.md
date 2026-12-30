@@ -51,7 +51,9 @@ I’m interested in the intersection of **cybersecurity, software, and creative 
 
 ##  CONTRIBUTION MATRIX
 <div align="center">
-  <img src="https://raw.githubusercontent.com/fahadsami69/fahadsami69/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
+  <img src="https://ghchart.rshah.org/00D4FF/fahadsami69" width="100%" alt="GitHub contribution matrix"/>
+  <br/><br/>
+  <a href="https://github.com/fahadsami69/fahadsami69/actions/workflows/snake.yml"><img src="https://img.shields.io/badge/SNAKE%20ANIMATION-ACTIONS%20WORKFLOW-00D4FF?style=for-the-badge&logo=githubactions&logoColor=02050B" alt="Run contribution snake workflow"/></a>
 </div>
 
 ##  TRANSMISSION // CONNECT
