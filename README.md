@@ -21,11 +21,14 @@ I’m interested in the intersection of **cybersecurity, software, and creative 
 
 > Exploring systems. Breaking assumptions. Building things that matter.
 
-##  ANALYTICS // SIGNAL OVERVIEW
+##  ANALYTICS // LIVE GITHUB DATA
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/fahadsami69/fahadsami69/main/assets/simulated-analytics.svg" width="100%" alt="Fictional profile analytics demo panel"/>
-  <sub>Concept numbers only — actual GitHub views, followers and stars are shown in the live badges below.</sub>
+  <img src="https://komarev.com/ghpvc/?username=fahadsami69&style=for-the-badge&color=063B58&label=PROFILE+VIEWS" alt="Live profile views"/>
+  <img src="https://img.shields.io/github/followers/fahadsami69?style=for-the-badge&color=063B58&labelColor=02050B&label=FOLLOWERS" alt="Live GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/fahadsami69?style=for-the-badge&color=063B58&labelColor=02050B&label=TOTAL+STARS" alt="Live GitHub stars"/>
+  <br/>
+  <img width="90%" src="https://github-readme-stats.vercel.app/api?username=fahadsami69&show_icons=true&hide_border=true&bg_color=00000000&title_color=00D4FF&text_color=C9D7E5&icon_color=00D4FF&rank_icon=github" alt="Live GitHub statistics"/>
 </div>
 
 ##  CLASSIFIED // PERSONA LAB
