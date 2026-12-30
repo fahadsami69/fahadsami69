@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050b14"/><stop offset=".55" stop-color="#071c2d"/><stop offset="1" stop-color="#020408"/></linearGradient>
+ <linearGradient id="neon"><stop stop-color="#00f0ff"/><stop offset=".52" stop-color="#277bff"/><stop offset="1" stop-color="#00ffbf"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#1b3a51" stroke-width=".6" opacity=".55"/></pattern>
+</defs>
+<rect width="1000" height="410" rx="18" fill="url(#bg)" stroke="#1c4964"/>
+<rect width="1000" height="410" rx="18" fill="url(#grid)"/>
+<path d="M0 82H1000M0 327H1000" stroke="#16405c"/>
+<text x="30" y="38" fill="#8db5c9" font-family="monospace" font-size="12" letter-spacing="4">FAHAD // PERSONA LAB</text>
+<text x="968" y="38" text-anchor="end" fill="#00e5ff" font-family="monospace" font-size="11">FICTIONAL SIMULATION / v.01</text>
+<text x="32" y="135" fill="#e7faff" font-family="monospace" font-size="34" font-weight="bold" letter-spacing="2">CLASSIFIED</text>
+<text x="32" y="173" fill="#00dfff" font-family="monospace" font-size="27" font-weight="bold" filter="url(#glow)">NIGHTFALL PROTOCOL</text>
+<text x="32" y="204" fill="#91aec0" font-family="monospace" font-size="13">A CYBERPUNK CONCEPT UNIVERSE — NOT A REAL OPERATION</text>
+<g transform="translate(32 238)" font-family="monospace">
+ <rect width="285" height="65" rx="7" fill="#071a29" stroke="#176081"/>
+ <text x="15" y="23" fill="#6e9bb3" font-size="10">ACCESS MODE</text><text x="15" y="47" fill="#00e5ff" font-size="16">STORY / SANDBOX</text>
+ <rect x="300" width="285" height="65" rx="7" fill="#071a29" stroke="#176081"/>
+ <text x="315" y="23" fill="#6e9bb3" font-size="10">THREAT INDEX</text><text x="315" y="47" fill="#00e5ff" font-size="16">CINEMATIC ONLY</text>
+ <rect x="600" width="285" height="65" rx="7" fill="#071a29" stroke="#176081"/>
+ <text x="615" y="23" fill="#6e9bb3" font-size="10">MISSION STATUS</text><text x="615" y="47" fill="#00e5ff" font-size="16">CONCEPT BUILD</text>
+</g>
+<g transform="translate(760 110)" fill="none" stroke="#00dfff">
+ <circle cx="85" cy="75" r="70" opacity=".35"/><circle cx="85" cy="75" r="52" opacity=".5"/><circle cx="85" cy="75" r="27" opacity=".8"/>
+ <path d="M85 0V150M10 75H160M32 22L138 128M138 22L32 128" opacity=".45"/>
+ <path d="M85 75L85 5A70 70 0 0 1 153 90Z" fill="#00dfff" opacity=".12"><animateTransform attributeName="transform" type="rotate" from="0 85 75" to="360 85 75" dur="7s" repeatCount="indefinite"/></path>
+ <circle cx="85" cy="75" r="5" fill="#00dfff" filter="url(#glow)"><animate attributeName="r" values="3;7;3" dur="1.4s" repeatCount="indefinite"/></circle>
+</g>
+<g font-family="monospace" font-size="11" fill="#00dfff"><text x="32" y="355">[01] NIGHTFALL</text><text x="250" y="355">[02] PHANTOM TRACE</text><text x="520" y="355">[03] ZERO SIGNAL</text></g>
+<text x="968" y="387" text-anchor="end" fill="#54778e" font-family="monospace" font-size="10">ALL NAMES / METRICS / EVENTS ARE FICTIONAL UI ELEMENTS</text>
+<rect x="0" y="0" width="1000" height="2" fill="#00dfff" opacity=".65"><animate attributeName="y" values="0;408;0" dur="8s" repeatCount="indefinite"/></rect>
+<rect x="0" y="0" width="1000" height="410" fill="#00dfff" opacity="0"><animate attributeName="opacity" values="0;.035;0" dur="5s" repeatCount="indefinite"/></rect>
+</svg>
