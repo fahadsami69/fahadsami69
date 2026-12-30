@@ -34,45 +34,17 @@ I’m interested in the intersection of **cybersecurity, software, and creative 
 ##  DEPLOYED // SELECTED PROJECTS
 
 <div align="center">
-  <table>
-    <tr>
-      <td width="50%" valign="top">
-        <h3>01 / IPSC STRANGERS</h3>
-        <sub>College stranger-chat platform</sub><br/><br/>
-        <a href="https://github.com/fahadsami69/Ipsc-strangers"><img src="https://img.shields.io/github/stars/fahadsami69/Ipsc-strangers?style=flat-square&color=00D4FF&label=STARS" alt="IPSC Strangers stars"/></a>
-        <a href="https://img.shields.io/github/languages/top/fahadsami69/Ipsc-strangers"><img src="https://img.shields.io/github/languages/top/fahadsami69/Ipsc-strangers?style=flat-square&color=163B58&label=LANGUAGE" alt="IPSC Strangers language"/></a>
-        <br/><a href="https://github.com/fahadsami69/Ipsc-strangers">OPEN REPOSITORY ↗</a>
-      </td>
-      <td width="50%" valign="top">
-        <h3>02 / PORTFOLIO</h3>
-        <sub>Personal web portfolio</sub><br/><br/>
-        <a href="https://github.com/fahadsami69/html-portfolio"><img src="https://img.shields.io/github/stars/fahadsami69/html-portfolio?style=flat-square&color=00D4FF&label=STARS" alt="Portfolio stars"/></a>
-        <a href="https://img.shields.io/github/languages/top/fahadsami69/html-portfolio"><img src="https://img.shields.io/github/languages/top/fahadsami69/html-portfolio?style=flat-square&color=163B58&label=LANGUAGE" alt="Portfolio language"/></a>
-        <br/><a href="https://github.com/fahadsami69/html-portfolio">OPEN REPOSITORY ↗</a>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <h3>03 / CREATIVE CODE REELS</h3>
-        <sub>Creative coding experiments</sub><br/><br/>
-        <a href="https://github.com/fahadsami69/creative-code-reels"><img src="https://img.shields.io/github/stars/fahadsami69/creative-code-reels?style=flat-square&color=00D4FF&label=STARS" alt="Creative Code Reels stars"/></a>
-        <a href="https://img.shields.io/github/languages/top/fahadsami69/creative-code-reels"><img src="https://img.shields.io/github/languages/top/fahadsami69/creative-code-reels?style=flat-square&color=163B58&label=LANGUAGE" alt="Creative Code Reels language"/></a>
-        <br/><a href="https://github.com/fahadsami69/creative-code-reels">OPEN REPOSITORY ↗</a>
-      </td>
-      <td width="50%" valign="top">
-        <h3>04 / 8TOY</h3>
-        <sub>Experimental web project</sub><br/><br/>
-        <a href="https://github.com/fahadsami69/8toy"><img src="https://img.shields.io/github/stars/fahadsami69/8toy?style=flat-square&color=00D4FF&label=STARS" alt="8toy stars"/></a>
-        <a href="https://img.shields.io/github/languages/top/fahadsami69/8toy"><img src="https://img.shields.io/github/languages/top/fahadsami69/8toy?style=flat-square&color=163B58&label=LANGUAGE" alt="8toy language"/></a>
-        <br/><a href="https://github.com/fahadsami69/8toy">OPEN REPOSITORY ↗</a>
-      </td>
-    </tr>
-  </table>
+  <a href="https://github.com/fahadsami69/Ipsc-strangers"><img src="https://raw.githubusercontent.com/fahadsami69/fahadsami69/main/assets/project-grid.svg" width="100%" alt="Animated neon project grid"/></a>
+  <br/>
+  <a href="https://github.com/fahadsami69/Ipsc-strangers">IPSC STRANGERS</a> ·
+  <a href="https://github.com/fahadsami69/html-portfolio">PORTFOLIO</a> ·
+  <a href="https://github.com/fahadsami69/creative-code-reels">CREATIVE CODE REELS</a> ·
+  <a href="https://github.com/fahadsami69/8toy">8TOY</a>
 </div>
 
 ##  TELEMETRY // GITHUB ACTIVITY
 
-<div align="center">
+<div align="center">\n  <img src="https://raw.githubusercontent.com/fahadsami69/fahadsami69/main/assets/telemetry.svg" width="100%" alt="Animated live telemetry waveform"/>
   <a href="https://github.com/fahadsami69?tab=repositories"><img src="https://img.shields.io/github?label=PUBLIC%20REPOSITORIES&logo=github&style=for-the-badge&color=071827" alt="GitHub public repositories"/></a>
   <img src="https://img.shields.io/github/followers/fahadsami69?label=FOLLOWERS&logo=github&style=for-the-badge&color=071827" alt="GitHub followers"/>
   <img src="https://img.shields.io/github/stars/fahadsami69?label=TOTAL%20STARS&logo=github&style=for-the-badge&color=071827" alt="GitHub stars"/>
@@ -85,19 +57,3 @@ I’m interested in the intersection of **cybersecurity, software, and creative 
   <sub>LIVE DATA · Updates when GitHub and the stats providers refresh their caches</sub>
 </div>
 
-##  CONTRIBUTION MATRIX
-<div align="center">
-  <img src="https://ghchart.rshah.org/00D4FF/fahadsami69" width="100%" alt="GitHub contribution matrix"/>
-  <br/><br/>
-  <a href="https://github.com/fahadsami69/fahadsami69/actions/workflows/snake.yml"><img src="https://img.shields.io/badge/SNAKE%20ANIMATION-ACTIONS%20WORKFLOW-00D4FF?style=for-the-badge&logo=githubactions&logoColor=02050B" alt="Run contribution snake workflow"/></a>
-</div>
-
-##  TRANSMISSION // CONNECT
-<div align="center">
-  <a href="https://github.com/fahadsami69"><img src="https://img.shields.io/badge/GITHUB-02050B?style=for-the-badge&logo=github&logoColor=EAFBFF"/></a>
-  <a href="https://instagram.com/whoevenfahad"><img src="https://img.shields.io/badge/INSTAGRAM-02050B?style=for-the-badge&logo=instagram&logoColor=00D4FF"/></a>
-  <br/><br/>
-  <samp>「 Curiosity is a tool. Keep it sharp. 」</samp>
-  <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:00D4FF,35:063B58,100:02050B&animation=twinkling" width="100%" alt="Animated footer"/>
-</div>
