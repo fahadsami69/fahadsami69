@@ -31,6 +31,13 @@ I’m interested in the intersection of **cybersecurity, software, and creative 
   <img width="90%" src="https://github-readme-stats.vercel.app/api?username=fahadsami69&show_icons=true&hide_border=true&bg_color=00000000&title_color=00D4FF&text_color=C9D7E5&icon_color=00D4FF&rank_icon=github" alt="Live GitHub statistics"/>
 </div>
 
+##  ANALYTICS // SIGNAL OVERVIEW
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/fahadsami69/fahadsami69/main/assets/simulated-analytics.svg" width="100%" alt="Animated demo profile analytics panel"/>
+  <sub>Illustrative demo counters; live GitHub metrics are displayed separately below.</sub>
+</div>
+
 ##  CLASSIFIED // PERSONA LAB
 
 <div align="center">
